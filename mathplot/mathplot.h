@@ -92,7 +92,7 @@
   #define WXDLLIMPEXP_DATA_MATHPLOT(type) type
 #endif
 
-#if defined(__GNUG__) && !defined(__APPLE__) && !defined(__INTEL_CLANG_COMPILER)
+#if defined(__GNUG__) && !defined(__APPLE__) && !defined(__INTEL_CLANG_COMPILER) && !defined(__clang__)
   #pragma interface "mathplot.h"
 #endif
 
